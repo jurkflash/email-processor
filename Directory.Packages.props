@@ -1,0 +1,12 @@
+<Project>
+  <PropertyGroup>
+    <!-- Enable central package management, https://learn.microsoft.com/en-us/nuget/consume-packages/Central-Package-Management -->
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="AWSSDK.SimpleEmail" Version="4.0.0.15" />
+	<PackageVersion Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+	<PackageVersion Include="Pokok.Messaging.Email" Version="1.2.0-preview.23" />
+	<PackageVersion Include="Pokok.BuildingBlocks.Messaging" Version="1.2.0-preview.23" />
+  </ItemGroup>
+</Project>
